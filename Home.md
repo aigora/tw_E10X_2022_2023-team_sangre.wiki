@@ -1,1 +1,6 @@
-Welcome to the tw_E10X_2022_2023-team_sangre wiki!
+#### TEAM_SANGRE
+**1. Información sobre la distribución del trabajo**
+
+**2. ¿Cómo utilizar el código?**
+
+**3. 
