@@ -5,7 +5,7 @@
 
 -Grupo: E-105
 
--Líneas de código: 3000-3200
+-Líneas de código: 2900-3000
 
 
 
