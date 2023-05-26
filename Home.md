@@ -3,4 +3,4 @@
 
 **2. ¿Cómo utilizar el código?**
 
-**3. Fragmentos de código interesantes**
+**3. Fragmentos interesantes de código**
