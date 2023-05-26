@@ -1,6 +1,6 @@
 #### TEAM_SANGRE
-**1. Información sobre la distribución del trabajo**
+## **1. Información sobre la distribución del trabajo**
 
-**2. ¿Cómo utilizar el código?**
+## **2. ¿Cómo utilizar el código?**
 
 **3. 
