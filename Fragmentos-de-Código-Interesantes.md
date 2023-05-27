@@ -185,6 +185,11 @@ Esta parte del código se puede encontrar entre las líneas 2635-2755 del trabaj
 
 
 # Gonzalo Morcillo García
+## Selección de Meses a Comparar
+
+## Apertura, Lectura y Cierre de Ficheros
+
+## Comparación entre Ambos Meses
 
 # Eduardo Arauz Yllanez
 
