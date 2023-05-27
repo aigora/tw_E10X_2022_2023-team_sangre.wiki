@@ -64,7 +64,7 @@ Pulsando esta opción el usuario abandonará el código, es decir, se cerrará s
 
 -Grupo: EE-105
 
--Líneas de código: ¿?
+-Líneas de código: Aproximadamente 3656 líneas.
 
 
 ## PREDICCIONES
