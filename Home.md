@@ -33,13 +33,9 @@
 
 - Menú
 
-### 3.2. *Parte Gonzalo*
+### 3.2. Gonzalo Morcillo García
 
-- Selección de Meses a Comparar
-
-- Apertura, Lectura y Cierre de Ficheros
-
-- Comparacion entre Ambos Meses
+- Comparación de Datos Mensuales
 
 ### 3.3. *Parte Álvaro*
 
