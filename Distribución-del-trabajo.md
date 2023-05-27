@@ -49,7 +49,7 @@ Pulsando esta opción el usuario abandonará el código, es decir, se cerrará s
 
 # Comparaciones
 
-### Anuales
+### ANUALES
 
 -Programador: Álvaro Cuesta Sanz
 
@@ -58,7 +58,7 @@ Pulsando esta opción el usuario abandonará el código, es decir, se cerrará s
 -Líneas de código: ¿?
 
 
-### Mensuales
+### MENSUALES
 
 -Programador: Gonzalo Morcillo García
 
