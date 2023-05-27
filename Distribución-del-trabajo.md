@@ -1,6 +1,6 @@
 **Hemos dividido el trabajo en tres grandes partes:**
 
-## Crear Cuenta/Inicio de Sesión/Menú General
+# Crear Cuenta/Inicio de Sesión/Menú General
 -Programador: David Cano Pérez
 
 -Grupo: E-105
@@ -11,7 +11,7 @@
 
 **Distribución de esta primera parte**
 
-_CREAR CUENTA_
+### CREAR CUENTA
 
 - Correo Electrónico y Contraseña
 
@@ -24,11 +24,11 @@ _CREAR CUENTA_
 - Código Postal y Provincia de residencia
 
 
-_INICIO DE SESIÓN_
+### INICIO DE SESIÓN
 
 - Introducir el Correo Electrónico y Contraseña correspondiente
 
-_MENU_
+### MENU
 
 Un menú principal en el que tendremos cuatro elecciones a elegir:
 
@@ -47,6 +47,30 @@ Pagina Web: [RED ELÉCTRICA](https://www.ree.es/es)
 Pulsando esta opción el usuario abandonará el código, es decir, se cerrará sesión.
 
 
-## Comparaciones
+# Comparaciones
+
+### Anuales
+
+-Programador: Álvaro Cuesta Sanz
+
+-Grupo: E-105
+
+-Líneas de código: ¿?
+
+
+### Mensuales
+
+-Programador: Gonzalo Morcillo García
+
+-Grupo: EE-105
+
+-Líneas de código: ¿?
+
 
 ## Predicciones
+
+-Programador: Jose Eduardo Arauz Yllanez 
+
+-Grupo: EE-105
+
+-Líneas de código: ¿?
