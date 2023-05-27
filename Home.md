@@ -12,6 +12,12 @@
  
 ### 2.2. Gonzalo Morcillo García
 
+- Selección de Meses a Comparar
+
+- Apertura, Lectura y Cierre de Ficheros
+
+- Comparacion entre Ambos Meses
+
 ### 2.3. Álvaro Cuesta Sanz
 
 ### 2.4. Jose Eduardo Arauz Yllanez
@@ -28,6 +34,12 @@
 - Menú
 
 ### 3.2. *Parte Gonzalo*
+
+- Selección de Meses a Comparar
+
+- Apertura, Lectura y Cierre de Ficheros
+
+- Comparacion entre Ambos Meses
 
 ### 3.3. *Parte Álvaro*
 
