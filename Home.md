@@ -56,4 +56,8 @@
 
 ## **4. Recursos utilizados**
 
-### 4.1. 
+### 4.1. Ficheros
+
+### 4.2. Estructuras
+
+### 4.3. Funciones
