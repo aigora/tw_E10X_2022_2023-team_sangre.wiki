@@ -18,6 +18,9 @@
 
 ### 3.1. David Cano Pérez
 
+- Crear Cuenta
+
+- Inicio de Sesión
  
 ### 3.2. Gonzalo Morcillo García
 
