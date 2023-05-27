@@ -10,7 +10,7 @@
 
 - Inicio de Sesión
  
-### 2.2. Gonzalo Morcillo García
+### [2.2. Gonzalo Morcillo García](https://github.com/aigora/tw_E10X_2022_2023-team_sangre/wiki/Fragmentos-de-C%C3%B3digo-Interesantes#gonzalo-morcillo-garc%C3%ADa) 
 
 - Selección de Meses a Comparar
 
