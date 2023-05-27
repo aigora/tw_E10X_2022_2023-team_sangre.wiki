@@ -1,8 +1,8 @@
 #### ÍNDICE
 **1. Información sobre la distribución del trabajo**
-     1.1. Autores
-     1.2. Recursos utilizados (web, ficheros, etc)
-     1.3. *por definir*
+     * Autores
+     * Recursos utilizados (web, ficheros, etc)
+     * *por definir*
 
 **2. Objetivos del trabajo y guía de utilización del programa**
      2.1. Breve descipción de las funcionabilidades del programa
