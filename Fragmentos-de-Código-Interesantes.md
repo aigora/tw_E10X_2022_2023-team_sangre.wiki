@@ -191,10 +191,9 @@ Esta parte del código se puede encontrar entre las líneas 2635-2755 del trabaj
 Una vez seleccionada la opción de Comparación en el Menú Principal, aparecerá un Segundo Menú propio de la parte de comparaciones en el que se podrá escoger qué tipo de datos se desea comparar, pudiendo elegir entre Datos Anuales (Parte de mi Compañero Álvaro) y Datos Mensuales (Parte de mi persona).
 Este menú se encontrará dentro de la función "f_comparacion_menu" ya que si no se producía un fallo en el que el menú salía duplicado.
 
-Código:
+Código de la Función "f_comparacion_menu":
 
-void f_comparacion_menu (char *eleccion_comparacion) /*Funcion Menu de Comparaciones*/ 
-{
+
 	char eleccion_comparacion_char;
 	
 	do /*Seleccion de la Funcion a Realizar */
@@ -216,19 +215,11 @@ void f_comparacion_menu (char *eleccion_comparacion) /*Funcion Menu de Comparaci
 La funcionalidad de la Comparación de Datos Anuales será explicada con mayor detalle por mi compañero Álvaro en su correspondiente apartado de Github.
 Si seleccionamos la opción de salir al menú, se llamará a la función "menu", volviendo de esta manera al Menú Principal.
 
-Código: (Evidentemente, hay un switch-case declarado anteriormente)
- 
-case 'c': /*Salir al Menu*/
-        {
-            menu();
-        }
 
 Por otro lado, si seleccionamos la opción "Comparación de Datos Mensuales", se abrirá un Menú de Selección de los Meses a Comparar, pudiendo elegir un mes en específico desde el (01/2020) hasta el (04/2023). Esta elección se realizará mediante la función "f_comparación_eleccion_mes".
 
-Código:
+Código (No perteneciente a la función "f_comparacion_menu" pero que interviene en el proceso de selección):
 
-case 'b': /* Datos Mensuales */
-        {
             int anio_mes_1;
 
             do /* Seleccion del Anio del Primer Mes */
@@ -268,7 +259,7 @@ case 'b': /* Datos Mensuales */
 
             } while ((anio_mes_1 == anio_mes_2) && (mes_1 == mes_2));
 
-Función "f_comparacion_eleccion_mes" :
+Código de la Función "f_comparacion_eleccion_mes" :
 
 int f_comparacion_eleccion_mes (int comparacion_eleccion_mes_int) /* Funcion Seleccion de Meses a Comparar */ 
 {
@@ -357,7 +348,7 @@ int f_comparacion_eleccion_mes (int comparacion_eleccion_mes_int) /* Funcion Sel
             } while ((comparacion_eleccion_mes < 1)||(comparacion_eleccion_mes > 4));
     }
     return comparacion_eleccion_mes;
-}
+
 
 ## Apertura, Lectura y Cierre de Ficheros
 
