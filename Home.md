@@ -46,7 +46,7 @@
 
 ### 3.3. *Parte Álvaro*
 
-### 3.4. *Parte Eduardo*
+### 3.4. Jose Eduardo Arauz Yllanez
 
 - Funcionabilidad 1 (mostrar datos)
 
@@ -56,5 +56,4 @@
 
 ## **4. Recursos utilizados**
 
-### 4.4. Jose Eduardo Arauz Yllanez
-Documentos csv pertenecientes a Red Eléctrica de España (REE).
+### 4.1. 
