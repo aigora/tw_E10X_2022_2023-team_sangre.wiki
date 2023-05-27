@@ -1,3 +1,4 @@
+#  David Cano Pérez
 ## Crear Cuenta
 
 - Comprobación de existencia del correo introducido
@@ -181,3 +182,10 @@ for(i = 0 ; i < longitud_cadena ; i++)
 ```
 Esta parte del código se puede encontrar entre las líneas 2635-2755 del trabajo, aconsejo analizarlo desde el propio código para ver todas las variables creadas, ya que considero que es más fácil entenderlo.
 
+
+
+# Gonzalo Morcillo García
+
+# Eduardo Arauz Yllanez
+
+# Ávaro Cuesta Sanz
