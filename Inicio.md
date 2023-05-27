@@ -22,6 +22,7 @@
 
 ### 2.4. Jose Eduardo Arauz Yllanez
 - Algoritmo para manejar ficheros y guardar datos en la estructura
+- Función de impresión de datos
 
 ## **3. ¿Cómo Utilizar el Código?**
 
