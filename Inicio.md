@@ -55,3 +55,6 @@
 - Funcionabilidad 3 (predicciones para el año 2023 y error absoluto medio esperado 2022-2023)
 
 ## **4. Recursos utilizados**
+
+### 4.4. Jose Eduardo Arauz Yllanez
+Documentos csv pertenecientes a Red Eléctrica de España (REE).
