@@ -1,8 +1,8 @@
 # ÍNDICE
-## **1. Información sobre la distribución del trabajo**
+## **1. Distribución del Trabajo**
 
 
-## **2. Fragmentos interesantes de código**
+## **2. Fragmentos de Código Interesantes**
 
 ### 2.1. David Cano Pérez
 
@@ -23,7 +23,7 @@
 ### 2.4. Jose Eduardo Arauz Yllanez
 
 
-## **3. ¿Cómo utilizar el código?**
+## **3. ¿Cómo Utilizar el Código?**
 
 ### 3.1. David Cano Pérez
 
