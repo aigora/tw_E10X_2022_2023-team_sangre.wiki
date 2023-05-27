@@ -264,8 +264,7 @@ Código (No perteneciente a la función "f_comparacion_menu" pero que interviene
 
 Código de la Función "f_comparacion_eleccion_mes" :
 
-int f_comparacion_eleccion_mes (int comparacion_eleccion_mes_int) /* Funcion Seleccion de Meses a Comparar */ 
-{
+
     int comparacion_eleccion_mes;
     
     if (comparacion_eleccion_mes_int == 2020)
