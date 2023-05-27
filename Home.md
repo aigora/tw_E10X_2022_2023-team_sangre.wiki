@@ -33,7 +33,7 @@
 
 - Menú
 
-### 3.2. Gonzalo Morcillo García
+### [3.2. Gonzalo Morcillo García](https://github.com/aigora/tw_E10X_2022_2023-team_sangre/wiki/%C2%BFC%C3%B3mo-utilizar-el-c%C3%B3digo%3F#gonzalo-morcillo-garc%C3%ADa)
 
 - Comparación de Datos Mensuales
 
