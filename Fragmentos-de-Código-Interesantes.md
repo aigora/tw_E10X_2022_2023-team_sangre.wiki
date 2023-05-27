@@ -211,7 +211,7 @@ void f_comparacion_menu (char *eleccion_comparacion) /*Funcion Menu de Comparaci
         *eleccion_comparacion = eleccion_comparacion_char;
         
     } while ((eleccion_comparacion_char!='a')&&(eleccion_comparacion_char!='b')&&(eleccion_comparacion_char!='c'));
-}
+
 
 La funcionalidad de la Comparación de Datos Anuales será explicada con mayor detalle por mi compañero Álvaro en su correspondiente apartado de Github.
 Si seleccionamos la opción de salir al menú, se llamará a la función "menu", volviendo de esta manera al Menú Principal.
