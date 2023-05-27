@@ -21,7 +21,7 @@
 ### 2.3. Álvaro Cuesta Sanz
 
 ### 2.4. Jose Eduardo Arauz Yllanez
-
+- Algoritmo para manejar ficheros y guardar datos en la estructura
 
 ## **3. ¿Cómo Utilizar el Código?**
 
