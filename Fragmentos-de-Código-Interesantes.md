@@ -183,9 +183,6 @@ for(i = 0 ; i < longitud_cadena ; i++)
 Esta parte del código se puede encontrar entre las líneas 2635-2755 del trabajo, aconsejo analizarlo desde el propio código para ver todas las variables creadas, ya que considero que es más fácil entenderlo.
 
 
-
-# Gonzalo Morcillo García
-
 # Gonzalo Morcillo García
 
 ## Selección de Meses a Comparar
@@ -570,6 +567,53 @@ int i;
         }
 
 ## Comparación entre Ambos Meses
+La comparación consiste en la diferencia de los datos de ambos meses pudiendo así comparar si han incrementado o disminuido los valores de los balances específicos de cada mes y los acumulados.
+En la comparación aparecen 18 parámetros:
+- Energía Hidráulica 
+- Energía Eólica
+- Energía Solar Fotovoltaica
+- Energía Solar Térmica
+- Otras Energías Renovables
+- Residuos Renovables 
+- Generación de Energía Renovable
+- Energía de Turbinación de Bombeo
+- Energía Nuclear
+- Energía de Ciclo Combinado
+- Energía de Carbón
+- Energía de Cogeneración
+- Residuos No Renovables
+- Generación de Energía No Renovable
+- Consumos en Bombeo
+- Enlace entre Península y Baleares
+- Saldo de Intercambios Internacionales 
+- Demanda
+
+Código:
+/*Impresion de la diferencia de valores del Primer y el Segundo mes*/
+
+            printf("Los valores obtenidos tras realizar la comparacion son: \n");
+            printf("\n");
+
+            printf("                     Variacion Mensual (GWh) ||  Variacion Acumulado Anual (GWh)  \n");
+                printf("  Hidraulica:                           %i   %i  \n",datos_mes_1_hidraulica_1-datos_mes_2_hidraulica_1, datos_mes_1_hidraulica_2-datos_mes_2_hidraulica_2);
+                printf("  Eolica:                               %i   %i  \n",datos_mes_1_eolica_1-datos_mes_2_eolica_1, datos_mes_1_eolica_2-datos_mes_2_eolica_2);
+                printf("  Solar Fotovoltaica:                   %i   %i  \n",datos_mes_1_solar_fotovoltaica_1-datos_mes_2_solar_fotovoltaica_1, datos_mes_1_solar_fotovoltaica_2-datos_mes_2_solar_fotovoltaica_2);
+                printf("  Solar Termica:                        %i   %i  \n",datos_mes_1_solar_termica_1-datos_mes_2_solar_termica_1, datos_mes_1_solar_termica_2-datos_mes_2_solar_termica_2);
+                printf("  Otras Renovables:                     %i   %i  \n",datos_mes_1_otras_renovables_1-datos_mes_2_otras_renovables_1, datos_mes_1_otras_renovables_2-datos_mes_2_otras_renovables_2);
+                printf("  Residuos Renovables:                  %i   %i  \n",datos_mes_1_residuos_renovables_1-datos_mes_2_residuos_renovables_1, datos_mes_1_residuos_renovables_2-datos_mes_2_residuos_renovables_2);
+                printf("  GENERACION RENOVABLE:                 %i   %i  \n",datos_mes_1_Generacion_Renovable_1-datos_mes_2_Generacion_Renovable_1, datos_mes_1_Generacion_Renovable_2-datos_mes_2_Generacion_Renovable_2);
+                printf("  Turbinacion Bombeo:                   %i   %i  \n",datos_mes_1_turbinacion_bombeo_1-datos_mes_2_turbinacion_bombeo_1, datos_mes_1_turbinacion_bombeo_2-datos_mes_2_turbinacion_bombeo_2);
+                printf("  Nuclear:                              %i   %i  \n",datos_mes_1_nuclear_1-datos_mes_2_nuclear_1, datos_mes_1_nuclear_2-datos_mes_2_nuclear_2);
+                printf("  Ciclo Combinado:                      %i   %i  \n",datos_mes_1_ciclo_combinado_1-datos_mes_2_ciclo_combinado_1, datos_mes_1_ciclo_combinado_2-datos_mes_2_ciclo_combinado_2);
+                printf("  Carbon:                               %i   %i  \n",datos_mes_1_carbon_1-datos_mes_2_carbon_1, datos_mes_1_carbon_2-datos_mes_2_carbon_2);
+                printf("  Cogeneracion:                         %i   %i  \n",datos_mes_1_cogeneracion_1-datos_mes_2_cogeneracion_1, datos_mes_1_cogeneracion_2-datos_mes_2_cogeneracion_2);
+                printf("  Residuos No Renovables:               %i   %i  \n",datos_mes_1_residuos_no_renovables_1-datos_mes_2_residuos_no_renovables_1, datos_mes_1_residuos_no_renovables_2-datos_mes_2_residuos_no_renovables_2);
+                printf("  GENERACION NO RENOVABLE:              %i   %i  \n",datos_mes_1_Generacion_No_Renovable_1-datos_mes_2_Generacion_No_Renovable_1, datos_mes_1_Generacion_No_Renovable_2-datos_mes_2_Generacion_No_Renovable_2);
+                printf("  Consumos en Bombeo:                   %i   %i  \n",datos_mes_1_consumos_en_bombeo_1-datos_mes_2_consumos_en_bombeo_1, datos_mes_1_consumos_en_bombeo_2-datos_mes_2_consumos_en_bombeo_2);
+                printf("  Enlace Peninsula-Baleares:            %i   %i  \n",datos_mes_1_enlace_peninsula_baleares_1-datos_mes_2_enlace_peninsula_baleares_1, datos_mes_1_enlace_peninsula_baleares_2-datos_mes_2_enlace_peninsula_baleares_2);
+                printf("  Saldo Intercambios Internacionales::  %i   %i  \n",datos_mes_1_saldo_intercambios_internacionales_1-datos_mes_2_saldo_intercambios_internacionales_1, datos_mes_1_saldo_intercambios_internacionales_2-datos_mes_2_saldo_intercambios_internacionales_2);
+                printf("  DEMANDA:                              %i   %i  \n",datos_mes_1_Demanda_1-datos_mes_2_Demanda_1, datos_mes_1_Demanda_2-datos_mes_2_Demanda_2);
+                printf("\n");
 
 # Eduardo Arauz Yllanez
 
