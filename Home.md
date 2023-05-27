@@ -10,7 +10,7 @@
 
 - Inicio de Sesión
  
-### [2.2. Gonzalo Morcillo García](https://github.com/aigora/tw_E10X_2022_2023-team_sangre/wiki/Fragmentos-de-C%C3%B3digo-Interesantes#gonzalo-morcillo-garc%C3%ADa) 
+### 2.2. Gonzalo Morcillo García  
 
 - Selección de Meses a Comparar
 
@@ -33,7 +33,7 @@
 
 - Menú
 
-### [3.2. Gonzalo Morcillo García](https://github.com/aigora/tw_E10X_2022_2023-team_sangre/wiki/%C2%BFC%C3%B3mo-utilizar-el-c%C3%B3digo%3F#gonzalo-morcillo-garc%C3%ADa)
+### 3.2. Gonzalo Morcillo García
 
 - Comparación de Datos Mensuales
 
