@@ -1,4 +1,4 @@
-# ÍNDICE
+# Índice
 ## **1. Distribución del Trabajo**
 
 
