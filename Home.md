@@ -6,6 +6,12 @@
 
 ### 2.1. David Cano Pérez
 
+- Crear Cuenta
+
+- Inicio de Sesión
+
+- Menú
+
 ### 2.2. *Parte Gonzalo*
 
 ### 2.3. *Parte Álvaro*
