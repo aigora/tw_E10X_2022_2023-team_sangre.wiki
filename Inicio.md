@@ -28,7 +28,7 @@
 
 - Función de regresión lineal
 
--
+- Función de error absoluto 2023-2022
 
 ## **3. ¿Cómo Utilizar el Código?**
 
