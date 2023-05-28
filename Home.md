@@ -58,13 +58,13 @@
 
 ### 4.1. Ficheros
 
-## Predicciones (Jose Eduardo Arauz Yllanez)
+### Predicciones (Jose Eduardo Arauz Yllanez)
 
 - Documentos .csv de Red.Electrica (ree.es): *generación mensual*, *emisiones de la generación*, *evolución de potencia instalada*.
 
 ### 4.2. Estructuras
 
-## Predicciones (Jose Eduardo Arauz Yllanez)
+### Predicciones (Jose Eduardo Arauz Yllanez)
 
 **Estructuras que guardan datos del fichero**
 
@@ -100,7 +100,7 @@ typedef struct
 
 ### 4.3. Funciones
 
-## Predicciones (Jose Eduardo Arauz Yllanez)
+### Predicciones (Jose Eduardo Arauz Yllanez)
 
 * Predicciones, función principal que contiene el menú y funcionabilidades: *void predicciones()*
     * Predicciones CO2, permite elegir una funcionabilidad de escoger en el menú el apartado de emisiones de CO2: *void prediccionesemisionco2()*
@@ -116,7 +116,7 @@ typedef struct
 
 ## **5. Explicación de la forma de subir el trabajo**
 
-## Predicciones (Jose Eduardo Arauz Yllanez)
+### Predicciones (Jose Eduardo Arauz Yllanez)
 
 Las causas son:
 
