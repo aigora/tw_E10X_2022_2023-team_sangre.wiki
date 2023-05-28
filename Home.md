@@ -52,7 +52,7 @@
 
 ### 3.3. *Parte Álvaro*
 
--Comparación de Datos Anuales
+- Comparación de Datos Anuales
 
 ### 3.4. Jose Eduardo Arauz Yllanez
 
