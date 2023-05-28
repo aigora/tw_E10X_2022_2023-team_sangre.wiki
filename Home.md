@@ -66,7 +66,7 @@
 
 ### 4.1. Ficheros
 
-- Ficheros de Inicio Sesión | Crear Cuenta | Menú
+- Ficheros de Crear Cuenta | Inicio de Sesión | Menú General
 
 - Ficheros de Comparación Anual
 
@@ -76,7 +76,7 @@
 
 ### 4.2. Estructuras
 
-- Estructuras de Inicio Sesión | Crear Cuenta | Menú
+- Estructuras de Crear Cuenta | Inicio de Sesión | Menú General
 
 - Estructuras de Comparación Anual
 
@@ -86,7 +86,7 @@
 
 ### 4.3. Funciones
 
-- Funciones de Inicio Sesión | Crear Cuenta | Menú
+- Funciones de Crear Cuenta | Inicio de Sesión | Menú General
 
 - Funciones de Comparación Anual
 
