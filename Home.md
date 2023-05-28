@@ -66,8 +66,32 @@
 
 ### 4.1. Ficheros
 
+- Ficheros de Inicio Sesión | Crear Cuenta | Menú
+
+- Ficheros de Comparación Anual
+
+- Ficheros de Comparación Mensual
+
+- Ficheros de Predicciones
+
 ### 4.2. Estructuras
 
+- Estructuras de Inicio Sesión | Crear Cuenta | Menú
+
+- Estructuras de Comparación Anual
+
+- Estructuras de Comparación Mensual
+
+- Estructuras de Predicciones
+
 ### 4.3. Funciones
+
+- Funciones de Inicio Sesión | Crear Cuenta | Menú
+
+- Funciones de Comparación Anual
+
+- Funciones de Comparación Mensual
+
+- Funciones de Predicciones
 
 ## **5. Explicación de la Forma de Subir el Trabajo**
