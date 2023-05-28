@@ -66,10 +66,6 @@
 
 ### 4.1. Ficheros
 
-### Predicciones (Jose Eduardo Arauz Yllanez)
-
-- Documentos .csv de Red.Electrica (ree.es): *generación mensual*, *emisiones de la generación*, *evolución de potencia instalada*.
-
 ### 4.2. Estructuras
 
 ### Predicciones (Jose Eduardo Arauz Yllanez)
