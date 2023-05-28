@@ -1,7 +1,3 @@
-
-![image](https://github.com/aigora/tw_E10X_2022_2023-team_sangre/assets/130751736/529170d0-1e24-4af0-b9b3-892fe1b59d61)
-
-
 # Índice
 ## **1. Distribución del Trabajo**
 
