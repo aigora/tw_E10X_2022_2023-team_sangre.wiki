@@ -122,4 +122,4 @@ typedef struct
     * Regresión lineal, hace los cálculo necesarios para obtener los datos esperados de 2023: *void rectaregresion(energias energia1[], int indice, int fechas)*
     * Cálculo del error absoluto medio 2022-2023, mezcla de regresión lineal y cálculo del error absoluto medio 2021-2022: *void errorabsolutomedio(energias energia1[], int indice, int fechas)*
 
-## **5. Explicación de la forma de subir el trabajo**
+## **5. Explicación de la Forma de Subir el Trabajo**
