@@ -1,6 +1,11 @@
 # Índice
 ## **1. Distribución del Trabajo**
 
+### 1.1. Crear Cuenta | Inicio de Sesión | Menú General
+
+### 1.2. Comparaciones
+
+### 1.3. Predicciones
 
 ## **2. Fragmentos de Código Interesantes**
 
