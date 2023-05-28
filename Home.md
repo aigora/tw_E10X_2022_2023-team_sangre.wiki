@@ -117,4 +117,4 @@
 
 - Leyenda
 
-## **7. Logo**
+## **7. Logo Team_Sangre**
