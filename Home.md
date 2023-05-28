@@ -52,6 +52,8 @@
 
 ### 3.3. *Parte Álvaro*
 
+-Comparación de Datos Anuales
+
 ### 3.4. Jose Eduardo Arauz Yllanez
 
 - Funcionabilidad 1 (mostrar datos)
