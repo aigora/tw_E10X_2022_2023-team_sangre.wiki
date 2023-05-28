@@ -97,3 +97,5 @@
 ## **5. Explicación de la Forma de Subir el Trabajo**
 
 ## **6. Diagrama del Flujo**
+
+- Leyenda
