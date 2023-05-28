@@ -20,6 +20,12 @@
 
 ### 2.3. Álvaro Cuesta Sanz
 
+- Selección de años a comparar
+
+- Apertura, lectura y cierre de ficheros
+
+- Comparación entre los años
+
 ### 2.4. Jose Eduardo Arauz Yllanez
 
 - Algoritmo para manejar ficheros y guardar datos en la estructura
