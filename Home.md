@@ -69,27 +69,33 @@
 **Estructuras que guardan datos del fichero**
 
 ```
+
 typedef struct
 {
 	char nombre[30];
 	double datos[100];
 }energias;
 
+```
 
 ```
+
 typedef struct
 {
 	float datos[100];
 }prediccion;
+
 ```
 
 **Estructura de lectura de ficheros**
 
 ```
+
 typedef struct
 {
 	char lector0_e[5000];
 }lectores_e;
+
 ```
 
 ### 4.3. Funciones
