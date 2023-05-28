@@ -3,9 +3,21 @@
 
 ### 1.1. Crear Cuenta | Inicio de Sesión | Menú General
 
+- Crear Cuenta
+
+- Inicio de Sesión
+
+- Menú General
+
 ### 1.2. Comparaciones
 
+- Anuales
+
+- Mensuales
+
 ### 1.3. Predicciones
+
+- Distribución de las Predicciones
 
 ## **2. Fragmentos de Código Interesantes**
 
