@@ -116,3 +116,5 @@
 ## **6. Diagrama del Flujo**
 
 - Leyenda
+
+## **7. Logo
