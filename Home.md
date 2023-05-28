@@ -123,5 +123,3 @@ typedef struct
     * Cálculo del error absoluto medio 2022-2023, mezcla de regresión lineal y cálculo del error absoluto medio 2021-2022: *void errorabsolutomedio(energias energia1[], int indice, int fechas)*
 
 ## **5. Explicación de la forma de subir el trabajo**
-
-### Predicciones (Jose Eduardo Arauz Yllanez)
