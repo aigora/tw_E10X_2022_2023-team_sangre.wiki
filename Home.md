@@ -73,11 +73,11 @@
 
 ### 3.4. Jose Eduardo Arauz Yllanez
 
-- Funcionabilidad 1 (mostrar datos)
+- Funcionalidad 1 (mostrar datos)
 
-- Funcionabilidad 2 (error absoluto medio 2021-2022)
+- Funcionalidad 2 (error absoluto medio 2021-2022)
 
-- Funcionabilidad 3 (predicciones para el año 2023 y error absoluto medio esperado 2022-2023)
+- Funcionalidad 3 (predicciones para el año 2023 y error absoluto medio esperado 2022-2023)
 
 ## **4. Recursos utilizados**
 
